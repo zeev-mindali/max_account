@@ -89,16 +89,7 @@ export default function Home() {
       <section className="section">
         <div className="mx-auto max-w-6xl">
           <h2 className="mb-2 text-3xl md:text-4xl">{home.testimonialsTitle}</h2>
-          <ul className="grid gap-6 md:grid-cols-3">
-            {home.testimonials.map((t) => (
-              <li key={t.name} className="card">
-                <blockquote className="mb-4 leading-7">"{t.quote}"</blockquote>
-                <p className="text-sm font-semibold">
-                  {t.name}, <span className="font-normal text-muted">{t.role}</span>
-                </p>
-              </li>
-            ))}
-          </ul>
+          <p className="leading-7 text-muted">{home.testimonialsNote}</p>
         </div>
       </section>
 
